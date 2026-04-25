@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Historia - ITLA</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+  
+    .navbar {
+      background-color: #003087;
+    }
+    .navbar-brand img {
+      height: 50px;
+    }
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #f0c040 !important;
+    }
+
+
+    .hero {
+      background-color: #003087;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #c8d8ff;
+    }
+
+   
+    .breadcrumb-bar {
+      background-color: #e9ecef;
+      padding: 10px 20px;
+      font-size: 0.9rem;
+    }
+    .breadcrumb-bar a {
+      color: #003087;
+      text-decoration: none;
+    }
+
+   
+    .historia-card {
+      background-color: #fff;
+      border-left: 5px solid #003087;
+      border-radius: 8px;
+      padding: 28px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      margin-bottom: 22px;
+    }
+    .historia-card h3 {
+      color: #003087;
+      font-weight: 700;
+      margin-bottom: 14px;
+      font-size: 1.15rem;
+    }
+    .historia-card p {
+      line-height: 1.8;
+      color: #444;
+      margin-bottom: 8px;
+    }
+    .historia-card p:last-child {
+      margin-bottom: 0;
+    }
+
+  
+    .video-section {
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 28px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      margin-bottom: 22px;
+      text-align: center;
+    }
+    .video-section p {
+      color: #555;
+      margin-bottom: 18px;
+    }
+    .video-placeholder {
+      background-color: #003087;
+      color: white;
+      padding: 55px 20px;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+    .video-placeholder i {
+      font-size: 3rem;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+   
+    .stats-card {
+      background-color: #003087;
+      color: white;
+      border-radius: 8px;
+      padding: 22px;
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    .stats-card .numero {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #f0c040;
+    }
+    .stats-card p {
+      font-size: 0.9rem;
+      margin-bottom: 0;
+      color: #c8d8ff;
+    }
+
+  
+    .area-badge {
+      display: inline-block;
+      background-color: #e8f0fe;
+      color: #003087;
+      border-radius: 20px;
+      padding: 6px 16px;
+      margin: 5px 4px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+
+    .sidebar-card {
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 22px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      margin-bottom: 22px;
+    }
+    .sidebar-card h6 {
+      color: #003087;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+  
+    .inscripcion-card {
+      background-color: #003087;
+      color: white;
+      border-radius: 8px;
+      padding: 22px;
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    .inscripcion-card h5 {
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+   
+    footer {
+      background-color: #003087;
+      color: #cce0ff;
+      padding: 40px 20px;
+      margin-top: 40px;
+    }
+    footer h6 {
+      color: #f0c040;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    footer a {
+      color: #cce0ff;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 6px;
+      font-size: 0.9rem;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+    footer p {
+      font-size: 0.9rem;
+      color: #aac0e0;
+    }
+    .footer-bottom {
+      border-top: 1px solid #1a4a9a;
+      margin-top: 28px;
+      padding-top: 15px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #aac0e0;
+    }
+    .social-links a {
+      display: inline-block;
+      margin-right: 14px;
+      color: #cce0ff;
+      font-size: 1.5rem;
+      text-decoration: none;
+    }
+    .social-links a:hover {
+      color: #f0c040;
+    }
+  </style>
+</head>
+<body>
+ <nav>
+    <a href="index.html">Inicio</a>
+    <a href="quienes-somos.html">Quiénes Somos</a>
+    <a href="historia.html">Historia</a>
+    <a href="oferta-academica.html">Oferta Académica</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="cage-digital.html">Cage Digital</a>
+    <a href="calidad-de-gestion.html">Calidad de Gestión</a>
+    <a href="gestion-docente.html">Gestión Docente</a>
+    <a href="rectoria.html">Rectoría</a>
+    <a href="transparencia.html">Transparencia</a>
+  </nav>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="Logo ITLA"/>
+      </a>
+      <div class="navbar-nav ms-auto flex-row flex-wrap">
+        <a class="nav-link px-2" href="#">Inicio</a>
+        <a class="nav-link px-2" href="#">Quiénes Somos</a>
+        <a class="nav-link px-2" style="color:#f0c040 !important;" href="#">Historia</a>
+        <a class="nav-link px-2" href="#">Oferta Académica</a>
+        <a class="nav-link px-2" href="#">Admisiones</a>
+        <a class="nav-link px-2" href="#">Becas</a>
+        <a class="nav-link px-2" href="#">Estudiantes</a>
+        <a class="nav-link px-2" href="#">Contactos</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="container">
+      <h1><i class="bi bi-clock-history me-2"></i>Historia del ITLA</h1>
+      <p>25 años formando el talento tecnológico de la República Dominicana</p>
+    </div>
+  </div>
+
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <a href="#">Inicio</a> &rsaquo; <span>Historia</span>
+    </div>
+  </div>
+
+
+  <div class="container mt-4 mb-5">
+    <div class="row">
+
+  
+      <div class="col-lg-8">
+
+      
+        <div class="text-center mb-4">
+          <img
+            src="https://itla.edu.do/wp-content/uploads/2025/05/25-aniversario-.png"
+            alt="25 Aniversario ITLA"
+            class="img-fluid"
+            style="max-width: 280px;"
+          />
+        </div>
+
+        <div class="video-section">
+          <p>Este video muestra la historia del Instituto Tecnológico de Las Américas (ITLA), destacando los eventos más importantes y su evolución a lo largo de los años.</p>
+          <div class="video-placeholder">
+            <i class="bi bi-play-circle-fill"></i>
+            Video Institucional ITLA<br/>
+            <small style="color:#aac0e0;">(Coloca aquí el iframe de YouTube)</small>
+          </div>
+        </div>
+
+     
+        <div class="historia-card">
+          <h3><i class="bi bi-flag-fill me-2"></i>Constitución e Inicio Formal (2000 – 2001)</h3>
+          <p>
+            El Instituto Tecnológico de las Américas (ITLA) quedó formalmente constituido como una institución pública mediante el <strong>Decreto No. 422-00</strong>, de fecha 15 de agosto del año 2000, emitido por el entonces presidente de la República, Dr. Leonel Fernández.
+          </p>
+          <p>
+            La inauguración oficial se llevó a cabo el <strong>13 de agosto de 2000</strong>, fecha que se conmemora como el aniversario institucional. Durante esa primera gestión se identificó la gran oportunidad que tenía la República Dominicana para insertarse en la <strong>Sociedad de la Información y del Conocimiento</strong>.
+          </p>
+          <p>
+            En <strong>marzo de 2001</strong>, bajo la presidencia de Hipólito Mejía, se concluyó la obra y se dio inicio formal a las operaciones del ITLA.
+          </p>
+        </div>
+
+   
+        <div class="historia-card">
+          <h3><i class="bi bi-gear-fill me-2"></i>Centro de Mecatrónica y Expansión (2004)</h3>
+          <p>
+            En <strong>2004</strong>, gracias a una donación del <strong>gobierno de Taiwán</strong>, se inauguró el centro de Mecatrónica más moderno del país, considerado la cuna de la manufactura moderna en la República Dominicana.
+          </p>
+          <p>
+            Este logro consolidó al ITLA como el <strong>instituto de educación tecnológica más importante de la región</strong>. Durante esta etapa también se impulsaron los primeros programas de capacitación de ciclo corto, alineados con certificaciones internacionales reconocidas en la industria tecnológica.
+          </p>
+        </div>
+
+   
+        <div class="historia-card">
+          <h3><i class="bi bi-mortarboard-fill me-2"></i>Institución de Educación Superior (2006)</h3>
+          <p>
+            El <strong>18 de julio de 2006</strong>, mediante la <strong>Resolución 05-2006</strong> del Ministerio de Educación Superior, Ciencia y Tecnología (MESCyT), el ITLA se convirtió oficialmente en una <strong>Institución Técnica de Educación Superior</strong>.
+          </p>
+          <p>Se iniciaron los primeros programas de tecnólogos en las siguientes áreas:</p>
+          <div class="mt-2 mb-2">
+            <span class="area-badge"><i class="bi bi-code-slash me-1"></i>Desarrollo de Software</span>
+            <span class="area-badge"><i class="bi bi-wifi me-1"></i>Redes de Información</span>
+            <span class="area-badge"><i class="bi bi-robot me-1"></i>Mecatrónica</span>
+            <span class="area-badge"><i class="bi bi-tools me-1"></i>Manufactura Automatizada</span>
+            <span class="area-badge"><i class="bi bi-image me-1"></i>Multimedia</span>
+          </div>
+          <p>
+            En los años siguientes, la oferta educativa experimentó un crecimiento acelerado, ampliando el catálogo de carreras técnicas superiores <strong>de cinco a quince</strong>.
+          </p>
+        </div>
+
+
+        <div class="historia-card">
+          <h3><i class="bi bi-trophy-fill me-2"></i>Reconocimientos y Calidad</h3>
+          <p>
+            El ITLA ha obtenido el <strong>Premio Nacional a la Calidad</strong> otorgado por el Ministerio de Administración Pública, convirtiéndose en la <strong>primera institución académica</strong> en recibir dicho galardón en la República Dominicana.
+          </p>
+          <p>
+            La institución también cuenta con la <strong>certificación ISO</strong> avalada por INDOCAL, reafirmando su compromiso con la excelencia en la gestión educativa y administrativa.
+          </p>
+          <div class="text-center mt-3">
+            <img
+              src="https://itla.edu.do/wp-content/uploads/2026/01/LOGO-ISO-INDOCAL.jpg"
+              alt="Sello ISO INDOCAL"
+              class="img-fluid"
+              style="max-width: 110px;"
+            />
+          </div>
+        </div>
+
+
+        <div class="historia-card">
+          <h3><i class="bi bi-geo-alt-fill me-2"></i>Expansión Nacional (2021 – Presente)</h3>
+          <p>
+            Desde el año <strong>2021</strong>, bajo la gestión del presidente Luis Abinader, el ITLA ha expandido su presencia a diversas regiones del país para acercar la educación técnica superior a todos los ciudadanos y reducir la brecha digital.
+          </p>
+          <p>Actualmente, además de la sede central en <strong>La Caleta, Boca Chica</strong>, el ITLA tiene presencia en:</p>
+          <ul style="color:#444; line-height:2.2; margin-top: 8px;">
+            <li><strong>Santiago de los Caballeros</strong></li>
+            <li><strong>San Pedro de Macorís</strong></li>
+            <li><strong>Santo Domingo Este</strong> (Los Tres Ojos)</li>
+            <li><strong>Santo Domingo Norte</strong> (Villa Mella)</li>
+            <li><strong>Bonao</strong>, provincia Monseñor Nouel</li>
+          </ul>
+        </div>
+
+        <div class="historia-card">
+          <h3><i class="bi bi-lightbulb-fill me-2"></i>Innovation Solution Factory e ITLAcademy</h3>
+          <p>
+            En la gestión actual, se creó el <strong>Innovation Solution Factory</strong>, un proyecto tecnológico e innovador dedicado a impulsar la transformación digital en instituciones gubernamentales y del sector privado, marcando un salto cualitativo hacia la <strong>Industria 4.0</strong>.
+          </p>
+          <p>
+            El ITLA también lanzó <strong>ITLAcademy</strong>, una plataforma de formación continua con diplomados y cursos en inteligencia artificial, ciencia de datos, ciberseguridad, desarrollo de software y mecatrónica, dirigida a profesionales y empresas.
+          </p>
+          <p>
+            Desde su fundación en el año 2000, el ITLA ha formado a más de <strong>254,000 dominicanos</strong> en áreas de tecnologías aplicadas, consolidándose como la institución líder en educación tecnológica del país.
+          </p>
+        </div>
+
+      </div>
+
+
+      <div class="col-lg-4">
+
+
+        <div class="inscripcion-card">
+          <h5>¡Tu futuro profesional empieza aquí!</h5>
+          <a href="#" class="btn btn-warning fw-bold px-4">Inscríbete</a>
+        </div>
+
+        <div class="stats-card">
+          <div class="numero">254,000+</div>
+          <p>Dominicanos formados desde el año 2000</p>
+        </div>
+
+        <div class="row g-3 mb-4">
+          <div class="col-6">
+            <div class="stats-card">
+              <div class="numero">25</div>
+              <p>Años de trayectoria</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="stats-card">
+              <div class="numero">15</div>
+              <p>Carreras técnicas</p>
+            </div>
+          </div>
+        </div>
+
+ 
+        <div class="sidebar-card">
+          <h6><i class="bi bi-laptop me-1"></i>Áreas de Especialización</h6>
+          <span class="area-badge">Desarrollo de Software</span>
+          <span class="area-badge">Redes de Información</span>
+          <span class="area-badge">Multimedia</span>
+          <span class="area-badge">Mecatrónica</span>
+          <span class="area-badge">Manufactura Automatizada</span>
+          <span class="area-badge">Seguridad Informática</span>
+          <span class="area-badge">Sonido</span>
+        </div>
+
+   
+        <div class="sidebar-card">
+          <h6><i class="bi bi-bullseye me-1"></i>Misión</h6>
+          <p style="font-size:0.9rem; color:#555; margin-bottom:0;">
+            Formar profesionales en tecnología y ciencia aplicada, por medio de metodologías innovadoras, involucramiento comunitario, valores éticos y conciencia global, contribuyendo al desarrollo nacional.
+          </p>
+        </div>
+
+   
+        <div class="sidebar-card">
+          <h6><i class="bi bi-eye me-1"></i>Visión</h6>
+          <p style="font-size:0.9rem; color:#555; margin-bottom:0;">
+            Proveer educación tecnológica de clase mundial.
+          </p>
+        </div>
+
+
+        <div class="sidebar-card">
+          <h6><i class="bi bi-envelope me-1"></i>Departamento de Comunicaciones</h6>
+          <p style="font-size:0.9rem; color:#555; margin-bottom:0;">comunicaciones@itla.edu.do</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <footer>
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-4 mb-4">
+          <img src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png" alt="Logo ITLA" style="height:50px; margin-bottom:15px;"/>
+          <p>
+            El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica.
+          </p>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6>Contáctanos</h6>
+          <a href="#"><i class="bi bi-telephone me-1"></i>(809) 738-4852</a>
+          <a href="#"><i class="bi bi-telephone me-1"></i>(809) 793-2557</a>
+          <a href="#"><i class="bi bi-envelope me-1"></i>info@itla.edu.do</a>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6>Búscanos</h6>
+          <p>
+            <i class="bi bi-geo-alt me-1"></i>
+            Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11606, R.D.
+          </p>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6>Infórmate</h6>
+          <a href="#">Términos de Uso</a>
+          <a href="#">Política de Privacidad</a>
+          <a href="#">Preguntas Frecuentes</a>
+        </div>
+
+      </div>
+
+      <div class="social-links mt-2 mb-2">
+        <a href="#" title="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" title="YouTube"><i class="bi bi-youtube"></i></a>
+        <a href="#" title="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 Todos los Derechos Reservados — Instituto Tecnológico de las Américas (ITLA)
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
